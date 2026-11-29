@@ -1,9 +1,648 @@
 {
   "format": "hlsieve-tournament-index",
   "formatVersion": 1,
-  "dataVersion": "58589f0ae86d006e",
+  "dataVersion": "1bd0b95179051de5",
   "startDate": "2026-09-19",
   "events": [
+    {
+      "id": "evt_09f9e9a17e2660c5",
+      "tournament": {
+        "type": "bloomcup",
+        "seriesName": "【ホロカ】ブルームカップ「白銀ノエル」 （2026年11月開催）"
+      },
+      "date": "2026-11-29",
+      "venue": {
+        "slug": "venue-cc4704fb65bc1a97",
+        "name": "CARDBASE JABURO"
+      },
+      "participantCount": 22,
+      "resultCoverage": {
+        "kind": "exact",
+        "maxRank": 8
+      },
+      "resultCount": 8,
+      "results": [
+        {
+          "id": "res_a79c515156d351d5",
+          "rank": 1,
+          "oshiCardNumber": "hBP09-001"
+        },
+        {
+          "id": "res_c6886f99979f535d",
+          "rank": 2,
+          "oshiCardNumber": "hEB01-001"
+        },
+        {
+          "id": "res_1140e565f8cb2059",
+          "rank": 3,
+          "oshiCardNumber": "hBP01-001"
+        },
+        {
+          "id": "res_a451c66b6de406ef",
+          "rank": 4,
+          "oshiCardNumber": "hBP06-006"
+        },
+        {
+          "id": "res_23bfc2026208a9fe",
+          "rank": 5,
+          "oshiCardNumber": "hBP06-006"
+        },
+        {
+          "id": "res_093842d5c4510be9",
+          "rank": 6,
+          "oshiCardNumber": "hBP09-001"
+        },
+        {
+          "id": "res_e6cc188285d5869e",
+          "rank": 7,
+          "oshiCardNumber": "hBP07-006"
+        },
+        {
+          "id": "res_eefd93cd085d0841",
+          "rank": 8,
+          "oshiCardNumber": "hBP07-006"
+        }
+      ]
+    },
+    {
+      "id": "evt_0d400faebb8599e2",
+      "tournament": {
+        "type": "bloomcup",
+        "seriesName": "【ホロカ】ブルームカップ「白銀ノエル」 （2026年11月開催）"
+      },
+      "date": "2026-11-29",
+      "venue": {
+        "slug": "venue-bb91256cb60dac4f",
+        "name": "Japan TCG Center那覇沖映通り店"
+      },
+      "participantCount": 29,
+      "resultCoverage": {
+        "kind": "exact",
+        "maxRank": 8
+      },
+      "resultCount": 8,
+      "results": [
+        {
+          "id": "res_ca3fcb6dc991fae1",
+          "rank": 1,
+          "oshiCardNumber": "hBP06-006"
+        },
+        {
+          "id": "res_d905ce9edb80d2a2",
+          "rank": 2,
+          "oshiCardNumber": "hBP09-004"
+        },
+        {
+          "id": "res_9d8cf772fcd04e66",
+          "rank": 3,
+          "oshiCardNumber": "hBP09-004"
+        },
+        {
+          "id": "res_1398a0c61f30cd9a",
+          "rank": 4,
+          "oshiCardNumber": "hBP09-003"
+        },
+        {
+          "id": "res_5e6949fc752b93a8",
+          "rank": 5,
+          "oshiCardNumber": "hBP09-001"
+        },
+        {
+          "id": "res_2b6ae9411f5073ad",
+          "rank": 6,
+          "oshiCardNumber": "hBP09-007"
+        },
+        {
+          "id": "res_59fbd1ec8cea04c0",
+          "rank": 7,
+          "oshiCardNumber": "hBP06-006"
+        },
+        {
+          "id": "res_d9270fe26447207e",
+          "rank": 8,
+          "oshiCardNumber": "hBP06-002"
+        }
+      ]
+    },
+    {
+      "id": "evt_1a5cb1caa2dce3ce",
+      "tournament": {
+        "type": "bloomcup",
+        "seriesName": "【ホロカ】ブルームカップ「白銀ノエル」 （2026年11月開催）"
+      },
+      "date": "2026-11-29",
+      "venue": {
+        "slug": "venue-64b37dbe87a0338b",
+        "name": "カードラボ名古屋大須店"
+      },
+      "participantCount": 27,
+      "resultCoverage": {
+        "kind": "exact",
+        "maxRank": 8
+      },
+      "resultCount": 8,
+      "results": [
+        {
+          "id": "res_c3d125ecf7a16898",
+          "rank": 1,
+          "oshiCardNumber": "hBP06-004"
+        },
+        {
+          "id": "res_e8c7695a9e8faf16",
+          "rank": 2,
+          "oshiCardNumber": "hBP08-005"
+        },
+        {
+          "id": "res_009ab2f52cdb4a21",
+          "rank": 3,
+          "oshiCardNumber": "hBP09-003"
+        },
+        {
+          "id": "res_bf35e1a8c84ad7fc",
+          "rank": 4,
+          "oshiCardNumber": "hBP09-004"
+        },
+        {
+          "id": "res_8c6c268b3548bf1f",
+          "rank": 5,
+          "oshiCardNumber": "hBP07-006"
+        },
+        {
+          "id": "res_550b73df25c6e173",
+          "rank": 6,
+          "oshiCardNumber": "hBP06-004"
+        },
+        {
+          "id": "res_79c0a23d85216f39",
+          "rank": 7,
+          "oshiCardNumber": "hBP09-005"
+        },
+        {
+          "id": "res_b8020d863b90b4d2",
+          "rank": 8,
+          "oshiCardNumber": "hBP09-004"
+        }
+      ]
+    },
+    {
+      "id": "evt_1bfe522c532e22a0",
+      "tournament": {
+        "type": "bloomcup",
+        "seriesName": "【ホロカ】ブルームカップ「白銀ノエル」 （2026年11月開催）"
+      },
+      "date": "2026-11-29",
+      "venue": {
+        "slug": "venue-ed112030d47e895f",
+        "name": "ブックエース植田店"
+      },
+      "participantCount": 25,
+      "resultCoverage": {
+        "kind": "exact",
+        "maxRank": 8
+      },
+      "resultCount": 8,
+      "results": [
+        {
+          "id": "res_d5c383bd8cf1ba09",
+          "rank": 1,
+          "oshiCardNumber": "hBP09-001"
+        },
+        {
+          "id": "res_fd9c64fcda5ccee8",
+          "rank": 2,
+          "oshiCardNumber": "hBP07-006"
+        },
+        {
+          "id": "res_44082632e3a74d8e",
+          "rank": 3,
+          "oshiCardNumber": "hBP06-006"
+        },
+        {
+          "id": "res_18faf44a10b9c826",
+          "rank": 4,
+          "oshiCardNumber": "hBP07-003"
+        },
+        {
+          "id": "res_14c12a7e71895b1a",
+          "rank": 5,
+          "oshiCardNumber": "hBP07-006"
+        },
+        {
+          "id": "res_ea7353c896ab6204",
+          "rank": 6,
+          "oshiCardNumber": "hBP07-001"
+        },
+        {
+          "id": "res_23497ee16974437d",
+          "rank": 7,
+          "oshiCardNumber": "hBP09-004"
+        },
+        {
+          "id": "res_613c8e43be8d5b3f",
+          "rank": 8,
+          "oshiCardNumber": "hBP09-003"
+        }
+      ]
+    },
+    {
+      "id": "evt_564680ef8209a30b",
+      "tournament": {
+        "type": "bloomcup",
+        "seriesName": "【ホロカ】ブルームカップ「白銀ノエル」 （2026年11月開催）"
+      },
+      "date": "2026-11-29",
+      "venue": {
+        "slug": "venue-96d8275da0aef219",
+        "name": "カードボックス福山店"
+      },
+      "participantCount": 30,
+      "resultCoverage": {
+        "kind": "exact",
+        "maxRank": 8
+      },
+      "resultCount": 8,
+      "results": [
+        {
+          "id": "res_187e244651f8303a",
+          "rank": 1,
+          "oshiCardNumber": "hBP06-006"
+        },
+        {
+          "id": "res_43df0d47dda8bd8b",
+          "rank": 2,
+          "oshiCardNumber": "hBP06-003"
+        },
+        {
+          "id": "res_250589513c1b0235",
+          "rank": 3,
+          "oshiCardNumber": "hBP09-004"
+        },
+        {
+          "id": "res_c60d62dac51f134e",
+          "rank": 4,
+          "oshiCardNumber": "hBP06-006"
+        },
+        {
+          "id": "res_02e56bae40f6652a",
+          "rank": 5,
+          "oshiCardNumber": "hEB01-003"
+        },
+        {
+          "id": "res_6de049a2c0caebce",
+          "rank": 6,
+          "oshiCardNumber": "hBP06-003"
+        },
+        {
+          "id": "res_d17f6eae21df4162",
+          "rank": 7,
+          "oshiCardNumber": "hBP07-003"
+        },
+        {
+          "id": "res_e0f6ecc9d4e9061d",
+          "rank": 8,
+          "oshiCardNumber": "hEB01-002"
+        }
+      ]
+    },
+    {
+      "id": "evt_72e74154b5e65a10",
+      "tournament": {
+        "type": "bloomcup",
+        "seriesName": "【ホロカ】ブルームカップ「白銀ノエル」 （2026年11月開催）"
+      },
+      "date": "2026-11-29",
+      "venue": {
+        "slug": "venue-bbc54e3357e6de6b",
+        "name": "カードラボ新潟店"
+      },
+      "participantCount": 4,
+      "resultCoverage": {
+        "kind": "exact",
+        "maxRank": 4
+      },
+      "resultCount": 4,
+      "results": [
+        {
+          "id": "res_e2308e60e14d2144",
+          "rank": 1,
+          "oshiCardNumber": "hBP06-008"
+        },
+        {
+          "id": "res_d4fccde4a5d50170",
+          "rank": 2,
+          "oshiCardNumber": "hBP07-006"
+        },
+        {
+          "id": "res_6696ff639ee6264f",
+          "rank": 3,
+          "oshiCardNumber": "hBP07-006"
+        },
+        {
+          "id": "res_033b7d8cb0341f50",
+          "rank": 4,
+          "oshiCardNumber": "hBP07-004"
+        }
+      ]
+    },
+    {
+      "id": "evt_b3276516a706431a",
+      "tournament": {
+        "type": "bloomcup",
+        "seriesName": "【ホロカ】ブルームカップ「白銀ノエル」 （2026年11月開催）"
+      },
+      "date": "2026-11-29",
+      "venue": {
+        "slug": "venue-4d5733a92948ae00",
+        "name": "フルコンプPLAYERS CENTER札幌駅前店"
+      },
+      "participantCount": 41,
+      "resultCoverage": {
+        "kind": "exact",
+        "maxRank": 8
+      },
+      "resultCount": 8,
+      "results": [
+        {
+          "id": "res_05a9fcf6f4e20e1a",
+          "rank": 1,
+          "oshiCardNumber": "hBP06-006"
+        },
+        {
+          "id": "res_c0aabdd431aaf860",
+          "rank": 2,
+          "oshiCardNumber": "hBP06-006"
+        },
+        {
+          "id": "res_88f500242a164d18",
+          "rank": 3,
+          "oshiCardNumber": "hBP04-002"
+        },
+        {
+          "id": "res_b2669a1e51eb1a3a",
+          "rank": 4,
+          "oshiCardNumber": "hBP07-006"
+        },
+        {
+          "id": "res_5575cb462fe0f6ba",
+          "rank": 5,
+          "oshiCardNumber": "hBP06-004"
+        },
+        {
+          "id": "res_623bcc6a86ae7556",
+          "rank": 6,
+          "oshiCardNumber": "hBP07-003"
+        },
+        {
+          "id": "res_0427fce2954c0eae",
+          "rank": 7,
+          "oshiCardNumber": "hBP07-003"
+        },
+        {
+          "id": "res_8fe284fc7c12cd70",
+          "rank": 8,
+          "oshiCardNumber": "hBP06-006"
+        }
+      ]
+    },
+    {
+      "id": "evt_b525cf792fa953bd",
+      "tournament": {
+        "type": "bloomcup",
+        "seriesName": "【ホロカ】ブルームカップ「白銀ノエル」 （2026年11月開催）"
+      },
+      "date": "2026-11-29",
+      "venue": {
+        "slug": "venue-f3ef84eb489a5efa",
+        "name": "Japan TCG Center八王子駅前店"
+      },
+      "participantCount": 24,
+      "resultCoverage": {
+        "kind": "exact",
+        "maxRank": 8
+      },
+      "resultCount": 8,
+      "results": [
+        {
+          "id": "res_ddaf2a8cd733ef70",
+          "rank": 1,
+          "oshiCardNumber": "hBP07-006"
+        },
+        {
+          "id": "res_3d3e2aff12ca4fa3",
+          "rank": 2,
+          "oshiCardNumber": "hBP06-006"
+        },
+        {
+          "id": "res_94c576aff191d3eb",
+          "rank": 3,
+          "oshiCardNumber": "hBP07-003"
+        },
+        {
+          "id": "res_ac558955f2f578b9",
+          "rank": 4,
+          "oshiCardNumber": "hBP07-006"
+        },
+        {
+          "id": "res_526e0d66973034fa",
+          "rank": 5,
+          "oshiCardNumber": "hBP07-006"
+        },
+        {
+          "id": "res_b34ed4384cae7484",
+          "rank": 6,
+          "oshiCardNumber": "hBP04-002"
+        },
+        {
+          "id": "res_d2301c7ef8b76152",
+          "rank": 7,
+          "oshiCardNumber": "hBP06-006"
+        },
+        {
+          "id": "res_137ba1d29faadc8e",
+          "rank": 8,
+          "oshiCardNumber": "hBP06-006"
+        }
+      ]
+    },
+    {
+      "id": "evt_cbfcbf9886b62cfc",
+      "tournament": {
+        "type": "bloomcup",
+        "seriesName": "【ホロカ】ブルームカップ「白銀ノエル」 （2026年11月開催）"
+      },
+      "date": "2026-11-29",
+      "venue": {
+        "slug": "venue-03721cb120ae33ba",
+        "name": "トレカショップ竜のしっぽ梅田NU茶屋町店"
+      },
+      "participantCount": 26,
+      "resultCoverage": {
+        "kind": "exact",
+        "maxRank": 8
+      },
+      "resultCount": 8,
+      "results": [
+        {
+          "id": "res_615614f13f8a93ed",
+          "rank": 1,
+          "oshiCardNumber": "hBP07-006"
+        },
+        {
+          "id": "res_ddd4b567ea7e2193",
+          "rank": 2,
+          "oshiCardNumber": "hBP06-006"
+        },
+        {
+          "id": "res_87db7a6c91b53c58",
+          "rank": 3,
+          "oshiCardNumber": "hBP06-006"
+        },
+        {
+          "id": "res_8defeaf618486e3a",
+          "rank": 4,
+          "oshiCardNumber": "hEB01-002"
+        },
+        {
+          "id": "res_cf8a2022981c12be",
+          "rank": 5,
+          "oshiCardNumber": "hBP07-006"
+        },
+        {
+          "id": "res_0e49483c2c9585a0",
+          "rank": 6,
+          "oshiCardNumber": "hBP06-006"
+        },
+        {
+          "id": "res_b4c049728df57eae",
+          "rank": 7,
+          "oshiCardNumber": "hBP09-004"
+        },
+        {
+          "id": "res_1bcb58fea18a1342",
+          "rank": 8,
+          "oshiCardNumber": "hBP07-006"
+        }
+      ]
+    },
+    {
+      "id": "evt_faf0fd79dd688d15",
+      "tournament": {
+        "type": "bloomcup",
+        "seriesName": "【ホロカ】ブルームカップ「白銀ノエル」 （2026年11月開催）"
+      },
+      "date": "2026-11-29",
+      "venue": {
+        "slug": "venue-ae57d5520cda2b9c",
+        "name": "カードショップ彩々鹿児島店"
+      },
+      "participantCount": 19,
+      "resultCoverage": {
+        "kind": "exact",
+        "maxRank": 8
+      },
+      "resultCount": 8,
+      "results": [
+        {
+          "id": "res_52a26374c84e3510",
+          "rank": 1,
+          "oshiCardNumber": "hBP07-006"
+        },
+        {
+          "id": "res_0f486be542872081",
+          "rank": 2,
+          "oshiCardNumber": "hBP09-001"
+        },
+        {
+          "id": "res_c855ff9a2163da1e",
+          "rank": 3,
+          "oshiCardNumber": "hBP01-008"
+        },
+        {
+          "id": "res_24a03e9d8b1d5c71",
+          "rank": 4,
+          "oshiCardNumber": "hBP06-006"
+        },
+        {
+          "id": "res_5096b2aa1958a606",
+          "rank": 5,
+          "oshiCardNumber": "hBP07-006"
+        },
+        {
+          "id": "res_1e8f0ab158d6925d",
+          "rank": 6,
+          "oshiCardNumber": "hEB01-002"
+        },
+        {
+          "id": "res_b892d0537b6062d7",
+          "rank": 7,
+          "oshiCardNumber": "hBP06-006"
+        },
+        {
+          "id": "res_7f4fe449390787a5",
+          "rank": 8,
+          "oshiCardNumber": "hEB01-001"
+        }
+      ]
+    },
+    {
+      "id": "evt_07bdf4ac253a5110",
+      "tournament": {
+        "type": "bloomcup",
+        "seriesName": "【ホロカ】ブルームカップ「白銀ノエル」 （2026年11月開催）"
+      },
+      "date": "2026-11-28",
+      "venue": {
+        "slug": "venue-b766080434b0baa4",
+        "name": "シーガル仙台駅前本店"
+      },
+      "participantCount": 36,
+      "resultCoverage": {
+        "kind": "variable"
+      },
+      "resultCount": 8,
+      "results": [
+        {
+          "id": "res_df2109864082ca22",
+          "rank": 1,
+          "oshiCardNumber": "hBP07-003"
+        },
+        {
+          "id": "res_e150b4351bdf1ae1",
+          "rank": 2,
+          "oshiCardNumber": "hBP07-006"
+        },
+        {
+          "id": "res_843dd14dc0d37ff9",
+          "rank": 3,
+          "oshiCardNumber": "hBP09-005"
+        },
+        {
+          "id": "res_9817f18c788a8e28",
+          "rank": 4,
+          "oshiCardNumber": "hBP07-006"
+        },
+        {
+          "id": "res_d51e47f2da0c8f9e",
+          "rank": 5,
+          "oshiCardNumber": "hBP06-006"
+        },
+        {
+          "id": "res_e063e9416a858715",
+          "rank": 5,
+          "oshiCardNumber": "hEB01-003"
+        },
+        {
+          "id": "res_e285af516d90afbd",
+          "rank": 7,
+          "oshiCardNumber": "hBP04-006"
+        },
+        {
+          "id": "res_286aa7b4abcee930",
+          "rank": 8,
+          "oshiCardNumber": "hBP09-001"
+        }
+      ]
+    },
     {
       "id": "evt_46f29e2d80243331",
       "tournament": {
