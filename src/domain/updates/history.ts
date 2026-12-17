@@ -3,6 +3,24 @@ import type { CardDataUpdateEntry } from './types'
 // Add only reviewed, actually published updates. Do not infer historical entries.
 export const CARD_DATA_UPDATE_HISTORY: readonly CardDataUpdateEntry[] = [
   {
+    id: 'card-data-2026-12-17',
+    publishedAt: '2026-12-17',
+    cardsDataVersion:
+      'sha256:72939739dcbe54f1f502ef42bf2f3c5a792a14b4d9377093bffac0ce929c07dc',
+    printingsDataVersion:
+      'sha256:8741548d8174e3953cd5689c00eb55ef61c62be0e580b7a83ae79bc55de69c6f',
+    summary: 'グローリー・エコーのカード情報を追加しました',
+    addedCards: 120,
+    changedCards: 394,
+    removedCards: 0,
+    addedPrintings: 280,
+    removedPrintings: 0,
+    notes: [
+      '12月18日発売のグローリー・エコーと、その他の公式カード情報の更新を反映しました。',
+      '終了したセレクションカップの使用可能カード分類を外しました。',
+    ],
+  },
+  {
     id: 'card-data-2026-10-24',
     publishedAt: '2026-10-24',
     cardsDataVersion:

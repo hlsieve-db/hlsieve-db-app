@@ -246,15 +246,12 @@ describe('production Card update audit', () => {
     const report = auditProductionUpdate(input())
 
     expect(report.chronology).toMatchObject({
-      products: 41,
+      products: 43,
       missingProductReleaseDates: [],
-      intentionallyNoSingleReleaseDate: [
-        '【使用可能カード】セレクションカップ',
-        'PRカード',
-      ],
-      multipleNonParallelCards: 111,
+      intentionallyNoSingleReleaseDate: ['PRカード'],
+      multipleNonParallelCards: 115,
       ambiguousCards: [],
-      fallbackCount: 73,
+      fallbackCount: 91,
     })
     expect(report.status).toBe('safe')
   }, 15_000)
@@ -459,7 +456,6 @@ describe('production Card update audit', () => {
       '未登録の商品',
     )
     expect(report.chronology.intentionallyNoSingleReleaseDate).toEqual([
-      '【使用可能カード】セレクションカップ',
       'PRカード',
     ])
     expect(report.warnings.map((item) => item.code)).toContain(

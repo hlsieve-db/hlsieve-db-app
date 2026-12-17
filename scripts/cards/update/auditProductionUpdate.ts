@@ -57,6 +57,7 @@ const EFFECT_TAGS = Object.keys(EFFECT_TAG_LABELS) as EffectTag[]
 const EXPECTED_IMAGE_HOST = 'hololive-official-cardgame.com'
 const REVIEWED_RETIRED_PRODUCT_ASSOCIATIONS = new Set([
   '【使用可能カード】hGS 2026 大阪 セレクションロード',
+  '【使用可能カード】セレクションカップ',
 ])
 
 function sha256(text: string): string {

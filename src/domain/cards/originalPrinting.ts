@@ -1,6 +1,9 @@
 import type { Card, CardPrintingGroupPublic, CardPrintingPublic } from './types'
 
 export const PRODUCT_RELEASE_DATES = {
+  'ブースターパック グローリー・エコー': '2026-12-18',
+  '2nd Anniversary Celebration Set': '2026-08-17',
+  クリスマススペシャルセット2026: '2026-10-22',
   '【hololive production OFFICIAL SHOP限定】hololive OFFICIAL CARD GAME 1st Anniversary Celebration Set':
     '2025-06-27',
   '【イベント物販／hololive production OFFICIAL SHOP限定商品】オフィシャルホロカコレクション-PCセット-':
