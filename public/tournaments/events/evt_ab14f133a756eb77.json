@@ -1,0 +1,741 @@
+{
+  "format": "hlsieve-tournament-event",
+  "formatVersion": 1,
+  "dataVersion": "e9ee8b66efa89a92",
+  "event": {
+    "id": "evt_ab14f133a756eb77",
+    "tournament": {
+      "type": "bloomcup",
+      "seriesName": "【ホロカ】ブルームカップ「白銀ノエル」 （2026年12月開催）"
+    },
+    "date": "2026-12-19",
+    "venue": {
+      "slug": "venue-aa27af91e7b8cf57",
+      "name": "カードラボオタロード本店"
+    },
+    "participantCount": 32,
+    "resultCoverage": {
+      "kind": "exact",
+      "maxRank": 8
+    },
+    "results": [
+      {
+        "id": "res_c3e32c3f28495ffb",
+        "rank": 1,
+        "oshiCardNumber": "hSD21-001",
+        "deckLogCode": "1BK5UU",
+        "deck": {
+          "oshi": [
+            {
+              "cardNumber": "hSD21-001",
+              "quantity": 1
+            }
+          ],
+          "main": [
+            {
+              "cardNumber": "hBP05-080",
+              "quantity": 2
+            },
+            {
+              "cardNumber": "hBP06-090",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hBP07-094",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hBP10-069",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP10-070",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP10-071",
+              "quantity": 3
+            },
+            {
+              "cardNumber": "hSD01-016",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hSD14-010",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hSD20-013",
+              "quantity": 3
+            },
+            {
+              "cardNumber": "hSD21-002",
+              "quantity": 13
+            },
+            {
+              "cardNumber": "hSD21-004",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hSD21-006",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hSD21-007",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hSD21-008",
+              "quantity": 2
+            }
+          ],
+          "cheer": [
+            {
+              "cardNumber": "hY05-008",
+              "quantity": 20
+            }
+          ]
+        }
+      },
+      {
+        "id": "res_b0a8321e33385aba",
+        "rank": 2,
+        "oshiCardNumber": "hBP06-007",
+        "deckLogCode": "1GGGN4",
+        "deck": {
+          "oshi": [
+            {
+              "cardNumber": "hBP06-007",
+              "quantity": 1
+            }
+          ],
+          "main": [
+            {
+              "cardNumber": "hBP02-079",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hBP02-084",
+              "quantity": 2
+            },
+            {
+              "cardNumber": "hBP10-069",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP10-070",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP10-071",
+              "quantity": 3
+            },
+            {
+              "cardNumber": "hSD14-010",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hSD20-012",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hSD20-013",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hSD21-002",
+              "quantity": 14
+            },
+            {
+              "cardNumber": "hSD21-003",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hSD21-004",
+              "quantity": 3
+            },
+            {
+              "cardNumber": "hSD21-006",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hSD21-007",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hSD21-008",
+              "quantity": 1
+            }
+          ],
+          "cheer": [
+            {
+              "cardNumber": "hY05-007",
+              "quantity": 20
+            }
+          ]
+        }
+      },
+      {
+        "id": "res_70e511a363a1f327",
+        "rank": 3,
+        "oshiCardNumber": "hBP10-004",
+        "deckLogCode": "18UN6C",
+        "deck": {
+          "oshi": [
+            {
+              "cardNumber": "hBP10-004",
+              "quantity": 1
+            }
+          ],
+          "main": [
+            {
+              "cardNumber": "hBP01-104",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP01-108",
+              "quantity": 3
+            },
+            {
+              "cardNumber": "hBP04-020",
+              "quantity": 3
+            },
+            {
+              "cardNumber": "hBP06-087",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP08-101",
+              "quantity": 3
+            },
+            {
+              "cardNumber": "hBP10-046",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP10-047",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP10-048",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP10-049",
+              "quantity": 2
+            },
+            {
+              "cardNumber": "hBP10-050",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP10-051",
+              "quantity": 3
+            },
+            {
+              "cardNumber": "hBP10-052",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP10-093",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP10-094",
+              "quantity": 4
+            }
+          ],
+          "cheer": [
+            {
+              "cardNumber": "hY04-016",
+              "quantity": 20
+            }
+          ]
+        }
+      },
+      {
+        "id": "res_edd719a3d00e6dbf",
+        "rank": 4,
+        "oshiCardNumber": "hBP08-001",
+        "deckLogCode": "1X88Z6",
+        "deck": {
+          "oshi": [
+            {
+              "cardNumber": "hBP08-001",
+              "quantity": 1
+            }
+          ],
+          "main": [
+            {
+              "cardNumber": "hBP01-028",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP01-030",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hBP01-104",
+              "quantity": 3
+            },
+            {
+              "cardNumber": "hBP02-084",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hBP03-088",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hBP05-074",
+              "quantity": 2
+            },
+            {
+              "cardNumber": "hBP05-080",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hBP06-090",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hBP07-094",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hBP07-097",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP08-008",
+              "quantity": 3
+            },
+            {
+              "cardNumber": "hBP08-009",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP08-010",
+              "quantity": 3
+            },
+            {
+              "cardNumber": "hBP08-011",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP08-012",
+              "quantity": 3
+            },
+            {
+              "cardNumber": "hBP08-014",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP08-105",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hBP08-106",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP10-018",
+              "quantity": 2
+            },
+            {
+              "cardNumber": "hSD01-016",
+              "quantity": 3
+            }
+          ],
+          "cheer": [
+            {
+              "cardNumber": "hY01-001",
+              "quantity": 8
+            },
+            {
+              "cardNumber": "hY05-001",
+              "quantity": 12
+            }
+          ]
+        }
+      },
+      {
+        "id": "res_ea80f67126a5245d",
+        "rank": 5,
+        "oshiCardNumber": "hBP10-005",
+        "deckLogCode": "SVLGU",
+        "deck": {
+          "oshi": [
+            {
+              "cardNumber": "hBP10-005",
+              "quantity": 1
+            }
+          ],
+          "main": [
+            {
+              "cardNumber": "hBP01-104",
+              "quantity": 2
+            },
+            {
+              "cardNumber": "hBP04-032",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP04-035",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hBP04-036",
+              "quantity": 2
+            },
+            {
+              "cardNumber": "hBP04-091",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP08-096",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP08-101",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP10-059",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP10-060",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP10-061",
+              "quantity": 3
+            },
+            {
+              "cardNumber": "hBP10-062",
+              "quantity": 2
+            },
+            {
+              "cardNumber": "hBP10-063",
+              "quantity": 2
+            },
+            {
+              "cardNumber": "hBP10-064",
+              "quantity": 3
+            },
+            {
+              "cardNumber": "hBP10-065",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP10-097",
+              "quantity": 2
+            },
+            {
+              "cardNumber": "hBP10-098",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hSD01-016",
+              "quantity": 2
+            },
+            {
+              "cardNumber": "hSD05-011",
+              "quantity": 2
+            }
+          ],
+          "cheer": [
+            {
+              "cardNumber": "hY05-001",
+              "quantity": 20
+            }
+          ]
+        }
+      },
+      {
+        "id": "res_0507540846233edc",
+        "rank": 6,
+        "oshiCardNumber": "hBP09-004",
+        "deckLogCode": "1L6MYU",
+        "deck": {
+          "oshi": [
+            {
+              "cardNumber": "hBP09-004",
+              "quantity": 1
+            }
+          ],
+          "main": [
+            {
+              "cardNumber": "hBP01-104",
+              "quantity": 2
+            },
+            {
+              "cardNumber": "hBP01-108",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hBP03-088",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hBP04-039",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP04-041",
+              "quantity": 3
+            },
+            {
+              "cardNumber": "hBP04-098",
+              "quantity": 2
+            },
+            {
+              "cardNumber": "hBP05-074",
+              "quantity": 2
+            },
+            {
+              "cardNumber": "hBP06-086",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hBP06-090",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hBP07-094",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hBP09-038",
+              "quantity": 2
+            },
+            {
+              "cardNumber": "hBP09-039",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP09-040",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hBP09-041",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP09-042",
+              "quantity": 2
+            },
+            {
+              "cardNumber": "hBP09-043",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hBP09-044",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP09-098",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hBP09-106",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP09-107",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP10-041",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hSD01-018",
+              "quantity": 2
+            },
+            {
+              "cardNumber": "hSD14-010",
+              "quantity": 2
+            }
+          ],
+          "cheer": [
+            {
+              "cardNumber": "hY03-013",
+              "quantity": 20
+            }
+          ]
+        }
+      },
+      {
+        "id": "res_5998f99174cdfd1d",
+        "rank": 7,
+        "oshiCardNumber": "hBP08-006",
+        "deckLogCode": "X5TEY",
+        "deck": {
+          "oshi": [
+            {
+              "cardNumber": "hBP08-006",
+              "quantity": 1
+            }
+          ],
+          "main": [
+            {
+              "cardNumber": "hBP01-104",
+              "quantity": 3
+            },
+            {
+              "cardNumber": "hBP01-108",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hBP02-061",
+              "quantity": 6
+            },
+            {
+              "cardNumber": "hBP05-074",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hBP07-091",
+              "quantity": 1
+            },
+            {
+              "cardNumber": "hBP08-068",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP08-069",
+              "quantity": 3
+            },
+            {
+              "cardNumber": "hBP08-070",
+              "quantity": 3
+            },
+            {
+              "cardNumber": "hBP08-071",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP08-072",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP08-073",
+              "quantity": 3
+            },
+            {
+              "cardNumber": "hBP08-074",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP08-098",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP08-110",
+              "quantity": 3
+            },
+            {
+              "cardNumber": "hBP09-098",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP10-067",
+              "quantity": 2
+            }
+          ],
+          "cheer": [
+            {
+              "cardNumber": "hY05-013",
+              "quantity": 20
+            }
+          ]
+        }
+      },
+      {
+        "id": "res_d4f256541214c7c8",
+        "rank": 8,
+        "oshiCardNumber": "hEB01-002",
+        "deckLogCode": "1SPH60",
+        "deck": {
+          "oshi": [
+            {
+              "cardNumber": "hEB01-002",
+              "quantity": 1
+            }
+          ],
+          "main": [
+            {
+              "cardNumber": "hBP02-032",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP02-033",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hBP05-080",
+              "quantity": 2
+            },
+            {
+              "cardNumber": "hBP06-089",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hEB01-011",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hEB01-012",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hEB01-013",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hEB01-014",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hEB01-017",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hEB01-025",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hEB01-026",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hSD09-002",
+              "quantity": 4
+            },
+            {
+              "cardNumber": "hSD14-010",
+              "quantity": 4
+            }
+          ],
+          "cheer": [
+            {
+              "cardNumber": "hY03-016",
+              "quantity": 3
+            },
+            {
+              "cardNumber": "hY04-011",
+              "quantity": 17
+            }
+          ]
+        }
+      }
+    ],
+    "source": {
+      "sourceType": "bushi-navi-public-browser-dom",
+      "sourceEventId": "1843995",
+      "sourceUrl": "https://www.bushi-navi.com/event/result/1843995"
+    }
+  }
+}
