@@ -1,7 +1,7 @@
 {
   "format": "hlsieve-tournament-index",
   "formatVersion": 1,
-  "dataVersion": "e9ee8b66efa89a92",
+  "dataVersion": "07189401d4d5392d",
   "startDate": "2026-09-19",
   "events": [
     {
@@ -61,6 +61,66 @@
           "id": "res_75d82ea3b56e7a0f",
           "rank": 8,
           "oshiCardNumber": "hBP07-003"
+        }
+      ]
+    },
+    {
+      "id": "evt_f0b7f8faae3070d6",
+      "tournament": {
+        "type": "bloomcup",
+        "seriesName": "【ホロカ】ブルームカップ「白銀ノエル」 （2026年12月開催）"
+      },
+      "date": "2026-12-21",
+      "venue": {
+        "slug": "venue-41af8b11a9947be7",
+        "name": "トーナメントセンターバトロコ柏駅前"
+      },
+      "participantCount": 19,
+      "resultCoverage": {
+        "kind": "exact",
+        "maxRank": 8
+      },
+      "resultCount": 8,
+      "results": [
+        {
+          "id": "res_49443a4b49da179f",
+          "rank": 1,
+          "oshiCardNumber": "hBP10-005"
+        },
+        {
+          "id": "res_e726882ccc294b60",
+          "rank": 2,
+          "oshiCardNumber": "hBP07-003"
+        },
+        {
+          "id": "res_390fbb6eb395101a",
+          "rank": 3,
+          "oshiCardNumber": "hBP10-006"
+        },
+        {
+          "id": "res_7627e238d2c4c79c",
+          "rank": 4,
+          "oshiCardNumber": "hBP06-006"
+        },
+        {
+          "id": "res_4569904733634483",
+          "rank": 5,
+          "oshiCardNumber": "hBP08-003"
+        },
+        {
+          "id": "res_0b2d750ee5c6f58a",
+          "rank": 6,
+          "oshiCardNumber": "hBP10-001"
+        },
+        {
+          "id": "res_c570d928efcae94c",
+          "rank": 7,
+          "oshiCardNumber": "hSD21-001"
+        },
+        {
+          "id": "res_a8268ab7478911f3",
+          "rank": 8,
+          "oshiCardNumber": "hBP09-006"
         }
       ]
     },
@@ -665,6 +725,66 @@
       ]
     },
     {
+      "id": "evt_06d5fc6ee7173982",
+      "tournament": {
+        "type": "bloomcup",
+        "seriesName": "【ホロカ】ブルームカップ「白銀ノエル」 （2026年12月開催）"
+      },
+      "date": "2026-12-19",
+      "venue": {
+        "slug": "venue-b766080434b0baa4",
+        "name": "シーガル仙台駅前本店"
+      },
+      "participantCount": 22,
+      "resultCoverage": {
+        "kind": "exact",
+        "maxRank": 8
+      },
+      "resultCount": 8,
+      "results": [
+        {
+          "id": "res_a3b4090fcb41ab93",
+          "rank": 1,
+          "oshiCardNumber": "hBP07-001"
+        },
+        {
+          "id": "res_0c909bf28556db0e",
+          "rank": 2,
+          "oshiCardNumber": "hBP06-006"
+        },
+        {
+          "id": "res_b8bd29eb2fa8348f",
+          "rank": 3,
+          "oshiCardNumber": "hSD21-001"
+        },
+        {
+          "id": "res_7b998c7aa448fe06",
+          "rank": 4,
+          "oshiCardNumber": "hBP09-004"
+        },
+        {
+          "id": "res_969466ef2f411003",
+          "rank": 5,
+          "oshiCardNumber": "hBP05-003"
+        },
+        {
+          "id": "res_502e8b84f93115a8",
+          "rank": 6,
+          "oshiCardNumber": "hBP01-001"
+        },
+        {
+          "id": "res_c3c045a2d9157ece",
+          "rank": 7,
+          "oshiCardNumber": "hBP06-006"
+        },
+        {
+          "id": "res_e8a174576af6fe0b",
+          "rank": 8,
+          "oshiCardNumber": "hBP06-006"
+        }
+      ]
+    },
+    {
       "id": "evt_098f3ff7b6a13c33",
       "tournament": {
         "type": "bloomcup",
@@ -781,6 +901,66 @@
           "id": "res_d256fac3eff063ff",
           "rank": 8,
           "oshiCardNumber": "hBP07-003"
+        }
+      ]
+    },
+    {
+      "id": "evt_34a6a5f1782f4935",
+      "tournament": {
+        "type": "bloomcup",
+        "seriesName": "【ホロカ】ブルームカップ「白銀ノエル」 （2026年12月開催）"
+      },
+      "date": "2026-12-19",
+      "venue": {
+        "slug": "venue-aabeb38618b190b5",
+        "name": "Cards of Paradise 桜木店"
+      },
+      "participantCount": 10,
+      "resultCoverage": {
+        "kind": "exact",
+        "maxRank": 8
+      },
+      "resultCount": 8,
+      "results": [
+        {
+          "id": "res_ed76352e9f984c12",
+          "rank": 1,
+          "oshiCardNumber": "hBP07-006"
+        },
+        {
+          "id": "res_cc71233ae219b5a6",
+          "rank": 2,
+          "oshiCardNumber": "hBP01-007"
+        },
+        {
+          "id": "res_9372ba9fc4a0ed0b",
+          "rank": 3,
+          "oshiCardNumber": "hBP01-001"
+        },
+        {
+          "id": "res_d69f6e1d51b15da9",
+          "rank": 4,
+          "oshiCardNumber": "hBP08-003"
+        },
+        {
+          "id": "res_79e7af5c4ea68628",
+          "rank": 5,
+          "oshiCardNumber": "hBP10-001"
+        },
+        {
+          "id": "res_630a5a34339ac930",
+          "rank": 6,
+          "oshiCardNumber": "hBP10-004"
+        },
+        {
+          "id": "res_d5481b47e487510b",
+          "rank": 7,
+          "oshiCardNumber": "hBP10-004"
+        },
+        {
+          "id": "res_bb8761599b2493cd",
+          "rank": 8,
+          "oshiCardNumber": "hBP07-006"
         }
       ]
     },
@@ -1021,6 +1201,66 @@
           "id": "res_2a4c27c2d19cfc46",
           "rank": 8,
           "oshiCardNumber": "hBP09-006"
+        }
+      ]
+    },
+    {
+      "id": "evt_d484dd23ac19910f",
+      "tournament": {
+        "type": "bloomcup",
+        "seriesName": "【ホロカ】ブルームカップ「白銀ノエル」 （2026年12月開催）"
+      },
+      "date": "2026-12-19",
+      "venue": {
+        "slug": "venue-29638e33f07f4268",
+        "name": "トレーディングカードゲームショップ193名駅椿店"
+      },
+      "participantCount": 17,
+      "resultCoverage": {
+        "kind": "exact",
+        "maxRank": 8
+      },
+      "resultCount": 8,
+      "results": [
+        {
+          "id": "res_610f575ab8edb5a6",
+          "rank": 1,
+          "oshiCardNumber": "hBP06-003"
+        },
+        {
+          "id": "res_ae95964a8a473fd6",
+          "rank": 2,
+          "oshiCardNumber": "hBP07-006"
+        },
+        {
+          "id": "res_1a8dbfce0894a842",
+          "rank": 3,
+          "oshiCardNumber": "hBP10-004"
+        },
+        {
+          "id": "res_45a7c9703781645c",
+          "rank": 4,
+          "oshiCardNumber": "hBP09-003"
+        },
+        {
+          "id": "res_f3d236888bc3ea14",
+          "rank": 5,
+          "oshiCardNumber": "hBP07-001"
+        },
+        {
+          "id": "res_37d8143231625db6",
+          "rank": 6,
+          "oshiCardNumber": "hBP08-005"
+        },
+        {
+          "id": "res_f7e95d54bf52b4d0",
+          "rank": 7,
+          "oshiCardNumber": "hBP07-006"
+        },
+        {
+          "id": "res_e199a38c06682480",
+          "rank": 8,
+          "oshiCardNumber": "hBP01-001"
         }
       ]
     },
