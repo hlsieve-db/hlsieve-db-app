@@ -1,9 +1,129 @@
 {
   "format": "hlsieve-tournament-index",
   "formatVersion": 1,
-  "dataVersion": "07189401d4d5392d",
+  "dataVersion": "93aab080ddfaed04",
   "startDate": "2026-09-19",
   "events": [
+    {
+      "id": "evt_75858a2538c282a1",
+      "tournament": {
+        "type": "bloomcup",
+        "seriesName": "【ホロカ】ブルームカップ「白銀ノエル」 （2026年12月開催）"
+      },
+      "date": "2026-12-22",
+      "venue": {
+        "slug": "venue-160a4929efac83a8",
+        "name": "カードショップ竜星のPAO秋葉原ロケット無線店"
+      },
+      "participantCount": 32,
+      "resultCoverage": {
+        "kind": "exact",
+        "maxRank": 8
+      },
+      "resultCount": 8,
+      "results": [
+        {
+          "id": "res_310f3df23fefd306",
+          "rank": 1,
+          "oshiCardNumber": "hBP01-008"
+        },
+        {
+          "id": "res_68ef4c78c424ea44",
+          "rank": 2,
+          "oshiCardNumber": "hBP06-003"
+        },
+        {
+          "id": "res_c26e467c673302e8",
+          "rank": 3,
+          "oshiCardNumber": "hSD20-001"
+        },
+        {
+          "id": "res_6e4ac7824d7b73de",
+          "rank": 4,
+          "oshiCardNumber": "hBP09-003"
+        },
+        {
+          "id": "res_6c827943ed9bc037",
+          "rank": 5,
+          "oshiCardNumber": "hBP07-005"
+        },
+        {
+          "id": "res_08ac6fc1963aff7d",
+          "rank": 6,
+          "oshiCardNumber": "hBP07-006"
+        },
+        {
+          "id": "res_958baea872e561bc",
+          "rank": 7,
+          "oshiCardNumber": "hBP09-003"
+        },
+        {
+          "id": "res_6f34998454f0bbd0",
+          "rank": 8,
+          "oshiCardNumber": "hBP10-004"
+        }
+      ]
+    },
+    {
+      "id": "evt_8735c75b8702605f",
+      "tournament": {
+        "type": "bloomcup",
+        "seriesName": "【ホロカ】ブルームカップ「白銀ノエル」 （2026年12月開催）"
+      },
+      "date": "2026-12-22",
+      "venue": {
+        "slug": "venue-10e356604a520f3c",
+        "name": "カードラボ札幌店"
+      },
+      "participantCount": 24,
+      "resultCoverage": {
+        "kind": "exact",
+        "maxRank": 8
+      },
+      "resultCount": 8,
+      "results": [
+        {
+          "id": "res_1f4434add8e5dc81",
+          "rank": 1,
+          "oshiCardNumber": "hBP10-004"
+        },
+        {
+          "id": "res_9a6301594ef332cd",
+          "rank": 2,
+          "oshiCardNumber": "hBP10-004"
+        },
+        {
+          "id": "res_5b30a933c22421a7",
+          "rank": 3,
+          "oshiCardNumber": "hBP09-001"
+        },
+        {
+          "id": "res_ed68b72a6c66e17e",
+          "rank": 4,
+          "oshiCardNumber": "hBP07-006"
+        },
+        {
+          "id": "res_76a49c1ce44bbde8",
+          "rank": 5,
+          "oshiCardNumber": "hBP08-003"
+        },
+        {
+          "id": "res_69225e73f51a289f",
+          "rank": 6,
+          "oshiCardNumber": "hBP10-004"
+        },
+        {
+          "id": "res_72edd89b4d27c3e7",
+          "rank": 7,
+          "oshiCardNumber": "hBP06-006"
+        },
+        {
+          "id": "res_d100e03bc24bc457",
+          "rank": 8,
+          "oshiCardNumber": "hSD20-001"
+        }
+      ]
+    },
     {
       "id": "evt_500af574b902dd80",
       "tournament": {
