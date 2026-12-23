@@ -1,9 +1,69 @@
 {
   "format": "hlsieve-tournament-index",
   "formatVersion": 1,
-  "dataVersion": "93aab080ddfaed04",
+  "dataVersion": "c6ecb71e3b8e1df2",
   "startDate": "2026-09-19",
   "events": [
+    {
+      "id": "evt_8847120fa5bfec83",
+      "tournament": {
+        "type": "bloomcup",
+        "seriesName": "【ホロカ】ブルームカップ「白銀ノエル」 （2026年12月開催）"
+      },
+      "date": "2026-12-23",
+      "venue": {
+        "slug": "venue-be755889d578f2aa",
+        "name": "カードラボ浜松店"
+      },
+      "participantCount": 16,
+      "resultCoverage": {
+        "kind": "exact",
+        "maxRank": 8
+      },
+      "resultCount": 8,
+      "results": [
+        {
+          "id": "res_ca111fb230217476",
+          "rank": 1,
+          "oshiCardNumber": "hSD10-001"
+        },
+        {
+          "id": "res_c052308609dafdc2",
+          "rank": 2,
+          "oshiCardNumber": "hBP06-006"
+        },
+        {
+          "id": "res_3352c4a4a5a45310",
+          "rank": 3,
+          "oshiCardNumber": "hBP09-001"
+        },
+        {
+          "id": "res_5315de07d6c0dddb",
+          "rank": 4,
+          "oshiCardNumber": "hSD21-001"
+        },
+        {
+          "id": "res_e9395d68bed0a514",
+          "rank": 5,
+          "oshiCardNumber": "hBP09-004"
+        },
+        {
+          "id": "res_74d075232d523eef",
+          "rank": 6,
+          "oshiCardNumber": "hBP10-002"
+        },
+        {
+          "id": "res_585e5f3e1606b9da",
+          "rank": 7,
+          "oshiCardNumber": "hBP10-001"
+        },
+        {
+          "id": "res_c01af43621b33a1a",
+          "rank": 8,
+          "oshiCardNumber": "hBP09-001"
+        }
+      ]
+    },
     {
       "id": "evt_75858a2538c282a1",
       "tournament": {
