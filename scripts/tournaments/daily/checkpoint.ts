@@ -20,6 +20,7 @@ export type DailyCheckpoint = {
   waitingIds: string[]
   reviewIds: string[]
   publicationEventIds: string[]
+  failureStage?: 'production-json' | 'production-ui'
   expectedDatasetVersion?: string
   gitCommitSha?: string
   productionStatus?: 'pending' | 'ok' | 'failed'

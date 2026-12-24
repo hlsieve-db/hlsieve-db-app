@@ -72,13 +72,38 @@ export function assertResultSmoke(observation: ResultSmokeObservation): void {
 }
 
 async function json<T>(path: string): Promise<T> {
-  const response = await fetch(new URL(path, SITE_ORIGIN))
+  const response = await fetch(new URL(path, SITE_ORIGIN), {
+    cache: 'no-store',
+    signal: AbortSignal.timeout(20_000),
+  })
   if (
     !response.ok ||
     !response.headers.get('content-type')?.includes('application/json')
   )
-    throw new Error(`Production JSON smoke failed: ${path}`)
+    throw new Error(
+      `Production JSON smoke failed: ${path} HTTP ${response.status} ${response.headers.get('content-type')}`,
+    )
   return response.json() as Promise<T>
+}
+
+async function readDeployedJson<T>(
+  path: string,
+  deadline: number,
+  pollMs: number,
+): Promise<T> {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return await json<T>(path)
+    } catch (error) {
+      const detail = error instanceof Error ? error.message : String(error)
+      if (attempt >= 3 || Date.now() + pollMs >= deadline)
+        throw new Error(
+          `Production JSON smoke failed: ${path} (attempt ${attempt}): ${detail}`,
+          { cause: error },
+        )
+      await new Promise((resolve) => setTimeout(resolve, pollMs))
+    }
+  }
 }
 
 export async function waitForProductionPublication(options: {
@@ -89,9 +114,14 @@ export async function waitForProductionPublication(options: {
   pollMs?: number
 }): Promise<void> {
   const deadline = Date.now() + (options.timeoutMs ?? 10 * 60_000)
+  const pollMs = options.pollMs ?? 10_000
   let index: TournamentIndexFile | undefined
   while (Date.now() < deadline) {
-    index = await json<TournamentIndexFile>('/tournaments/index.json')
+    index = await readDeployedJson<TournamentIndexFile>(
+      '/tournaments/index.json',
+      deadline,
+      pollMs,
+    )
     if (index.dataVersion === options.expectedVersion) break
     await new Promise((resolve) =>
       setTimeout(resolve, options.pollMs ?? 10_000),
@@ -99,15 +129,19 @@ export async function waitForProductionPublication(options: {
   }
   if (index?.dataVersion !== options.expectedVersion)
     throw new Error('Production deployment version timeout.')
-  const master = await json<TournamentOshiMasterFile>(
+  const master = await readDeployedJson<TournamentOshiMasterFile>(
     '/tournaments/oshi-master.json',
+    deadline,
+    pollMs,
   )
   if (master.cardsDataVersion !== options.cardsDataVersion)
     throw new Error('Production Cards/Oshi version mismatch.')
   const summaries = new Map(index.events.map((event) => [event.id, event]))
   for (const eventId of options.eventIds) {
-    const event = await json<TournamentEventFile>(
+    const event = await readDeployedJson<TournamentEventFile>(
       `/tournaments/events/${eventId}.json`,
+      deadline,
+      pollMs,
     )
     const summary = summaries.get(eventId)
     if (

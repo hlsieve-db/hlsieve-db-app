@@ -41,6 +41,46 @@ describe('Tournament Daily Production verification', () => {
       }),
     ).resolves.toBeUndefined()
   })
+  it('retries a temporarily unavailable event while keeping the verified index', async () => {
+    const fetch = vi
+      .fn()
+      .mockResolvedValueOnce(
+        response({
+          dataVersion: 'dataset',
+          events: [{ id: 'evt_1', resultCount: 1 }],
+        }),
+      )
+      .mockResolvedValueOnce(response({ cardsDataVersion: 'cards' }))
+      .mockResolvedValueOnce(new Response('unavailable', { status: 503 }))
+      .mockResolvedValueOnce(
+        response({
+          dataVersion: 'dataset',
+          event: { id: 'evt_1', results: [{}] },
+        }),
+      )
+    vi.stubGlobal('fetch', fetch)
+    await waitForProductionPublication({
+      expectedVersion: 'dataset',
+      cardsDataVersion: 'cards',
+      eventIds: ['evt_1'],
+      pollMs: 1,
+    })
+    expect(fetch).toHaveBeenCalledTimes(4)
+    expect(fetch.mock.calls[2]![0]).toEqual(fetch.mock.calls[3]![0])
+  })
+  it('stops after three failed reads and reports the failing path', async () => {
+    const fetch = vi.fn().mockRejectedValue(new Error('connection reset'))
+    vi.stubGlobal('fetch', fetch)
+    await expect(
+      waitForProductionPublication({
+        expectedVersion: 'dataset',
+        cardsDataVersion: 'cards',
+        eventIds: [],
+        pollMs: 1,
+      }),
+    ).rejects.toThrow(/index.json.*attempt 3.*connection reset/)
+    expect(fetch).toHaveBeenCalledTimes(3)
+  })
   it('rejects HTML fallback and stale Card catalog versions', async () => {
     vi.stubGlobal('fetch', vi.fn().mockResolvedValue(response({}, 'text/html')))
     await expect(

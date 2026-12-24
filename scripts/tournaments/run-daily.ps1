@@ -6,6 +6,8 @@ $stamp = Get-Date -Format 'yyyyMMdd-HHmmss'
 $log = Join-Path $logDirectory "$stamp.log"
 Push-Location $repo
 try {
-  & npm run tournaments:daily -- --yesterday 2>&1 | Tee-Object -FilePath $log
+  # Windows PowerShell treats redirected native stderr as a terminating error under Stop.
+  $ErrorActionPreference = 'Continue'
+  & npm run tournaments:daily -- --yesterday 2>&1 | ForEach-Object { $_.ToString() } | Tee-Object -FilePath $log -ErrorAction Stop
   exit $LASTEXITCODE
 } finally { Pop-Location }

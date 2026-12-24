@@ -267,12 +267,15 @@ try {
       await writeDailyCheckpoint(checkpoint)
     },
     production: async (version, eventIds, representatives) => {
+      checkpoint.failureStage = 'production-json'
       await waitForProductionPublication({
         expectedVersion: version,
         cardsDataVersion: cardsData.dataVersion,
         eventIds,
       })
+      checkpoint.failureStage = 'production-ui'
       await smokeProductionUi(representatives)
+      delete checkpoint.failureStage
       checkpoint = {
         ...checkpoint,
         phase: 'production-verified',
@@ -294,7 +297,7 @@ try {
     reviewIds: summary.review,
     publicationEventIds: summary.published,
     expectedDatasetVersion: summary.datasetVersion,
-    gitCommitSha: summary.commit,
+    gitCommitSha: summary.commit ?? recoveryCommit,
     productionStatus: summary.production === 'ok' ? 'ok' : undefined,
   }
   await writeDailyCheckpoint(checkpoint)
